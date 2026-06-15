@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KIM JAEWON — INTERACTIVE COMPUTING</title>
+  <meta name="description" content="All projects are created using p5.js and ml5.js. A static portfolio showcasing interactive computing works.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+  <header class="site-header">
+    <a href="index.html" class="hd-left">INTERACTIVE COMPUTING</a>
+    <a href="index.html" class="hd-center">KIM JAEWON PROJECT</a>
+    <button class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span class="hbr hbr-1"></span>
+      <span class="hbr hbr-2"></span>
+      <span class="hbr hbr-3"></span>
+    </button>
+  </header>
+
+  <!-- Full-bleed artwork rotator -->
+  <div class="rotator" id="rotator">
+    <iframe class="r-frame" id="mainFrame" title="Interactive sketch" allow="camera; microphone" scrolling="no"></iframe>
+    <div class="r-curtain" id="rCurtain"></div>
+    <div class="r-overlay">
+      <div class="r-info">
+        <div class="r-meta">
+          <span class="r-num" id="rNum">—</span>
+          <span class="r-divider">/</span>
+          <span class="r-title" id="rTitle">—</span>
+          <span class="r-tech" id="rTech"></span>
+        </div>
+        <a class="r-link" id="rLink" href="#">VIEW PROJECT ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Progress bar -->
+  <div class="r-progress">
+    <div class="r-progress-fill" id="progressFill"></div>
+  </div>
+
+  <!-- Navigation overlay -->
+  <div class="nav-overlay" id="navOverlay" role="dialog" aria-modal="true" aria-label="All projects">
+    <div class="nav-inner">
+      <div class="nav-top">
+        <p class="nav-about">
+          All projects are created using p5.js and ml5.js.<br>
+          This website is a static portfolio site designed to showcase<br>
+          and archive interactive computing works developed with p5.js and ml5.js.
+        </p>
+        <button class="nav-close" id="closeBtn" aria-label="Close menu">
+          CLOSE<span class="close-x">&times;</span>
+        </button>
+      </div>
+      <div class="project-list" id="projectList"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
